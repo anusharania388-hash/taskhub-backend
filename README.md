@@ -1,5 +1,3 @@
-# taskhub-backend
-TaskHub Node.js Backend API with PostgreSQL
 # TaskHub Backend
 
 TaskHub is a Node.js REST API for managing tasks. It uses Express.js and PostgreSQL.
